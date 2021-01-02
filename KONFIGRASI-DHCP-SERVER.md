@@ -19,6 +19,7 @@ untuk memasukkan repository dan tambahkan tanda "**#**" yang sudah digaris merah
 ![](https://1.bp.blogspot.com/-hKhIuiJauVA/X-_x9sNh6QI/AAAAAAAAAxA/uuJL-X7Q-isDgm0YwPVsSD1qAQ8qzXieQCLcBGAsYHQ/s603/Screenshot_5.png)
 
 6. Perintah **nano /etc/hosts** untuk menggantikan hostname lama ke hostname baru dan disini kita ganti hostname lalu ganti IP Address yang sesuai pada PC/Laptop kalian
+
 ![](https://1.bp.blogspot.com/-kXiKDNiTFO0/X-_7YYyRPII/AAAAAAAAAyU/7vQiOILl5KErID43XmxAlLjMDXnaUiIQgCLcBGAsYHQ/s516/Screenshot_16.png)
 
 7. Perintah **nano /etc/resolv.conf** untuk membuat dns server kemudian sesuaikan lagi IP Addressnya
