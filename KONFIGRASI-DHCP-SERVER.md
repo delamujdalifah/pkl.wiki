@@ -7,6 +7,7 @@ kembali lagi dengan saya Dela Mujdalifah, kali ini saya ingin menjelaskan tentan
 
 2. lalu perintah **nano /etc/apt/sources.list** 
 untuk memasukkan repository dan tambahkan tanda "**#**" yang sudah digaris merahi
+
 ![](https://1.bp.blogspot.com/-Fo58PeehYsE/X-_7XcRrYJI/AAAAAAAAAyI/lCv_ZXcY31E9Co-2qTeqLgmWq-FeF5n6QCLcBGAsYHQ/s805/Screenshot_13.png)
 
 3. perintah **apt-get update** 
