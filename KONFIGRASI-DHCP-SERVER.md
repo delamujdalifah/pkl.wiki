@@ -31,6 +31,7 @@ Disini saya menggunakan IP class c dengan prefix /24, berikut contohnya seperti 
 
 9. Perintah n**ano /etc/default/isc-dhcp-server** untuk memasukkan nama interface yang dijadikan sebagai dhcp server
 Cari > "**interfacesv4**" ubah menjadi "**enp0s3**" Hilangkan tanda “**#**” pada awal baris tersebut . Dan tambahkan tanda "**#**" pada "**interfacesv6**"
+
 ![](https://1.bp.blogspot.com/-0Bhze6ljcrU/X-_yG9tBTII/AAAAAAAAAxk/wIsNMDWyXOQtSfR0cPHINVZvRIubjA62gCLcBGAsYHQ/s647/Screenshot_9.png)
 
 10. Perintah **nano /etc/network/interfaces** ubah IP Address, gateway dan dns-name servers sesuai PC/Laptop kalian
