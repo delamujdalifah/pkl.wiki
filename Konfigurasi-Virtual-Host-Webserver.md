@@ -116,7 +116,7 @@ untuk mengaktifkan virtual host
 
 ![](https://1.bp.blogspot.com/-n1X5SzkVV6Y/YAGjNdPeLJI/AAAAAAAAA2c/D2Kx340DC4076j_O69W2mHQU7KZE6bIQwCLcBGAsYHQ/s516/WhatsApp%2BImage%2B2021-01-15%2Bat%2B11.48.03.jpeg)
 
-https://1.bp.blogspot.com/-qZaay-5AbhQ/YAGjNIoQauI/AAAAAAAAA2U/hc5-6SRP32I4SzJbf6D8dUY0-64H_ex1ACLcBGAsYHQ/s545/WhatsApp%2BImage%2B2021-01-15%2Bat%2B11.48.03%2B%25281%2529.jpeg
+![]( https://1.bp.blogspot.com/-qZaay-5AbhQ/YAGjNIoQauI/AAAAAAAAA2U/hc5-6SRP32I4SzJbf6D8dUY0-64H_ex1ACLcBGAsYHQ/s545/WhatsApp%2BImage%2B2021-01-15%2Bat%2B11.48.03%2B%25281%2529.jpeg)
 
 23. Setelah itu kalian buka browser dan masukkan ip nya, lalu masuk ke file yang sudah dibuat.
 
