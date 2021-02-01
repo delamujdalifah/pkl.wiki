@@ -5,8 +5,7 @@ setelah itu kita lanjut ke langkah-langkah nya
 
 langkah-langkah : 
 1. yang pertama kita setting dulu network nya pada adapter 1 dan 2 dengan Bridged Adapter 
-https://1.bp.blogspot.com/-RjxUG6ar_wM/YBdwwQuSixI/AAAAAAAAA6w/9ze517XS4Bo3ECJxiyoCizmYHb-4GB38wCLcBGAsYHQ/s923/Screenshot_1.png
-
+![](https://1.bp.blogspot.com/-RjxUG6ar_wM/YBdwwQuSixI/AAAAAAAAA6w/9ze517XS4Bo3ECJxiyoCizmYHb-4GB38wCLcBGAsYHQ/s923/Screenshot_1.png)
 2. lalu login ke debian 
 https://1.bp.blogspot.com/-s3M20ooU3JM/YBdwy554FFI/AAAAAAAAA7U/hhOiIuPsPzMrTIF3FbjTQEphG8lILYYYwCLcBGAsYHQ/s669/Screenshot_2.png
 
